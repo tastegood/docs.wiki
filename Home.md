@@ -5,6 +5,6 @@ Member
 - tomueeen93
 - zer0004
 
-Buisiness IDEAs
+Buisiness ideas
 
 Schedule
