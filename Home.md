@@ -1,11 +1,11 @@
-Tastegood Wiki
+# Tastegood Wiki
 ***
 
-Member
+# Member
 - tomueeen93
 - zer0004
 
-Bussiness Idea
+# Bussiness Idea
 - バイト派遣
     - 人材教育＋人材派遣。急に人員が必要になった提携店舗に人材を派遣するサービス
 
@@ -25,4 +25,3 @@ Bussiness Idea
     - 店のメニューやレジの自動決済導入
     - 病院の問診票アプリ化
 
-Schedule
