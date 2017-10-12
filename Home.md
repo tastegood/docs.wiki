@@ -5,6 +5,7 @@ Member
 - tomueeen93
 - zer0004
 
+Bussiness Idea
 - バイト派遣
  * 人材教育＋人材派遣。急に人員が必要になった提携店舗に人材を派遣するサービス
 
